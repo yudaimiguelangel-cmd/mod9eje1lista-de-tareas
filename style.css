@@ -1,0 +1,141 @@
+:root {
+    --primary: #6366f1;
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --text: #0f172a;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --radius: 14px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #6366f1, #22c55e);
+    display: grid;
+    place-items: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 480px;
+    padding: 1rem;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 1rem;
+    color: #fff;
+}
+
+header p {
+    opacity: 0.9;
+    font-size: 0.9rem;
+}
+
+.todo-app {
+    background: var(--card);
+    border-radius: var(--radius);
+    padding: 1.5rem;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+/* INPUT */
+.input-section {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.input-section input {
+    flex: 1;
+    padding: 0.7rem;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+}
+
+.input-section button {
+    padding: 0.7rem 1rem;
+    background: var(--primary);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* FILTERS */
+.filters {
+    display: flex;
+    justify-content: space-between;
+    margin: 1rem 0;
+    gap: 0.4rem;
+}
+
+.filter-btn {
+    flex: 1;
+    padding: 0.4rem;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: none;
+    cursor: pointer;
+    font-size: 0.8rem;
+    color: var(--muted);
+}
+
+.filter-btn.active {
+    background: var(--primary);
+    color: #fff;
+}
+
+.filter-btn span {
+    font-weight: 600;
+}
+
+/* LIST */
+.todo-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.todo-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.6rem;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+.todo-item.completed span {
+    text-decoration: line-through;
+    color: var(--muted);
+}
+
+.todo-item span {
+    flex: 1;
+    cursor: pointer;
+}
+
+/* ACTIONS */
+.actions {
+    margin-top: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.85rem;
+    color: var(--muted);
+}
+
+.actions button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: var(--primary);
+}
